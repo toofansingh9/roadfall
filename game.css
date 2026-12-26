@@ -246,3 +246,6 @@
   body:has(#done:not([hidden])) :is(.hud,#toast,#pause,#mute,#cam,#touch){visibility:hidden}
   @media (min-width:561px) and (min-height:521px){#strip{width:min(460px,36vw)}}
   #credits a{color:inherit;pointer-events:auto}
+  /* upright phone: sideways shows more of the road, but upright still works */
+  #turn{display:none;font-weight:600;font-size:15px;color:var(--gold);margin-top:8px}
+  @media (orientation:portrait) and (max-width:560px){body.touch #turn{display:block}}
