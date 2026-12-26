@@ -1,0 +1,38 @@
+Roadfall: credits and licences
+
+Car models. All were changed: smaller pictures, new paint colours, badges hidden.
+
+Neel        "Fictional supercar - V12 Goblin" by ollitei
+            https://sketchfab.com/3d-models/fictional-supercar-v12-goblin-0a20e49ad5774d778567cb5c3f345786
+            CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+
+Lohit       "Bokaroo '67 - Low poly model" by Daniel Zhabotinsky
+            https://sketchfab.com/3d-models/bokaroo-67-low-poly-model-22015d1863d6455aa31cfd738b972c50
+            CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+
+Panna       "Milano '95 - Low poly model" by Daniel Zhabotinsky
+            https://sketchfab.com/3d-models/milano-95-low-poly-model-122a22d210234596ad23623588d0d166
+            CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+
+The five friends and the sword, shield and staff
+            "KayKit: Adventurers Character Pack (1.0)" by Kay Lousberg, www.kaylousberg.com
+            https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0
+            CC0 1.0  http://creativecommons.org/publicdomain/zero/1.0/   (changed: only four of the animations kept)
+
+Street, wall and rock photos in City Escape (textures/)
+            Poly Haven, https://polyhaven.com : Asphalt 02 and Red Brick 03 (Rob Tuytel), Concrete Pavement (Charlotte Baglioni),
+            Cracked Concrete Wall (Dimitrios Savva, Rico Cilliers), Cliff Side (James Ray Cock, Jenelle van Heerden, Dario Barresi)
+            CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/   (changed: saved smaller)
+
+Program libraries (licence texts in lib/)
+            Jolt Physics and JoltPhysics.js (Jorrit Rouwe), MIT
+            recast-navigation-js (Isaac Mason), MIT; Recast Navigation (Mikko Mononen), zlib licence
+            Effekseer for WebGL (Effekseer Project), MIT
+            three.js r128 and its GLTFLoader (three.js authors), MIT
+
+Explosion and fire pictures (lib/fx/)
+            Effekseer sample effects, see lib/fx/CREDITS.txt
+
+Fonts (fonts/)
+            Outfit (The Outfit Project Authors) and JetBrains Mono (The JetBrains Mono Project Authors)
+            SIL Open Font License 1.1, see fonts/OFL.txt

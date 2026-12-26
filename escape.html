@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Roadfall: City Escape</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="game.css">
+<div id="view"></div>
+<div class="hud">
+  <section class="panel" id="way">
+    <div class="label">To the bay tunnel</div>
+    <div id="left">1384 m</div>
+    <div class="label" id="behind">Falling street</div>
+    <div id="gapbar" role="progressbar" aria-label="Distance to the falling street" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i></i></div>
+  </section>
+  <section class="panel" id="timebox"><div class="label">Time</div><div id="clocknow">0.0 s</div></section>
+  <div id="keys" class="panel"><b>W</b>&nbsp;<b>↑</b> go &nbsp; <b>S</b>&nbsp;<b>↓</b> brake &nbsp; <b>A</b>&nbsp;<b>D</b> or <b>←</b>&nbsp;<b>→</b> steer<br><b>C</b> camera &nbsp; <b>R</b> back on the road &nbsp; <b>M</b> sound &nbsp; <b>P</b> pause</div>
+  <div id="dash"><div class="panel" id="speedbox"><div class="label">Speed</div><div id="speed">0<span>&nbsp;km/h</span></div><div id="bar"><i></i></div></div></div>
+</div>
+<div id="air" hidden></div>
+<div id="burn"></div>
+<div id="toast" role="status"><div class="kind"></div><div class="name"></div><div class="sub"></div></div>
+<button id="cam" class="panel" aria-label="Change the view">View</button>
+<div id="touch">
+  <div class="pair"><button data-t="left" aria-label="Left">◀</button><button data-t="right" aria-label="Right">▶</button></div>
+  <div class="pair"><button data-t="brake" aria-label="Brake">■</button><button data-t="gas" aria-label="Gas">▲</button></div>
+</div>
+<div id="gate"><div>
+  <h1>City <em>Escape</em></h1>
+  <p>The city is falling down. The road is breaking behind you. Drive fast, jump the gap and reach the tunnel. Everyone else is already safe.</p>
+  <div id="cars" role="group" aria-label="Choose your car"></div>
+  <button id="go" disabled>Loading the city…</button>
+  <div id="credits"><a href="index.html">Back to the valley</a> · <a href="CREDITS.txt" target="_blank">Car models: ollitei, Daniel Zhabotinsky (credits)</a></div>
+  <div id="legend"><span class="kb"><b>W ↑</b> go</span><span class="kb"><b>S ↓</b> brake</span><span class="kb"><b>A D ← →</b> steer</span><span class="kb"><b>C</b> camera</span><span class="kb"><b>R</b> back on the road</span><span class="kb"><b>P</b> pause</span><span class="tt"><b>▲</b> tap once to go <b>■</b> stop</span><span class="tt"><b>◀ ▶</b> steer</span><span class="tt"><b>View</b> camera</span></div>
+  <div id="calm"><label class="opt"><input type="checkbox" id="help"> Help me steer</label><label class="opt"><input type="checkbox" id="less"> Less flashing and shaking</label></div>
+</div></div>
+<div id="done" role="dialog" aria-label="Safe" hidden><div>
+  <h2>Safe zone!</h2><dl id="result"></dl>
+  <button class="go" id="again">Run again</button><a class="go quiet" href="inferno.html">Inferno Road</a><a class="go quiet" href="index.html">Back to the valley</a>
+</div></div>
+<script src="lib/three.min.js"></script>
+<script>if (!window.THREE) document.getElementById("go").textContent = "No connection. Reload the page.";</script>
+<script src="lib/GLTFLoader.js"></script>
+<script src="lib/effekseer.min.js"></script>
+<script type="module" src="escape.js"></script>
+</html>
